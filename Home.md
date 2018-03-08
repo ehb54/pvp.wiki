@@ -2,5 +2,5 @@
 
 ![](https://github.com/ehb54/pvp/blob/master/doc/pvp1.png)
 ![](https://github.com/ehb54/pvp/blob/master/doc/pvp2.png)
-![](https://github.com/ehb54/pvp/blob/master/doc/pvp3.png)
+![](https://github.com/ehb54/pvp/blob/master/doc/pvp3a.png)
 ![](https://github.com/ehb54/pvp/blob/master/doc/pvp4.png)
